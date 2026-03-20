@@ -1,0 +1,8 @@
+name = "broken_observability_api_cicd"
+description = "Fix a broken FastAPI service and CI pipeline"
+
+[environment]
+dockerfile = "environment/Dockerfile"
+
+[environment.runtime]
+python = "3.12"
